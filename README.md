@@ -1,4 +1,4 @@
-# ohmyjosh
+# ohmyjosh-skills
 
 Personal workspace and reusable AI agent skills repository by OhMyJosh.
 
@@ -28,9 +28,9 @@ skills/
 Install all skills or a specific skill:
 
 ```bash
-npx skills add ohmyjoooooosh-commits/ohmyjosh
+npx skills add ohmyjoooooosh-commits/ohmyjosh-skills
 # or install a single skill
-npx skills add ohmyjoooooosh-commits/ohmyjosh --skill first-principles
+npx skills add ohmyjoooooosh-commits/ohmyjosh-skills --skill first-principles
 ```
 
 ### Manual Installation
@@ -38,8 +38,8 @@ npx skills add ohmyjoooooosh-commits/ohmyjosh --skill first-principles
 Clone this repository and copy the desired skill folder into your agent's skills directory (for example `~/.agents/skills/`):
 
 ```bash
-git clone https://github.com/ohmyjoooooosh-commits/ohmyjosh.git
-cp -r ohmyjosh/skills/first-principles ~/.agents/skills/
+git clone https://github.com/ohmyjoooooosh-commits/ohmyjosh-skills.git
+cp -r ohmyjosh-skills/skills/first-principles ~/.agents/skills/
 ```
 
 ### Direct Prompt Usage
